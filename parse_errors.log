@@ -1,0 +1,46 @@
+2026-04-17 17:32:37,190 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Beaver Valley 1/2008.pdf: extracted 30 records, expected 32
+2026-04-17 17:32:39,656 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Braidwood 1/2008.pdf: extracted 20 records, expected 21
+2026-04-17 17:32:40,852 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Braidwood 2/2008.pdf: extracted 40 records, expected 17
+2026-04-17 17:32:41,295 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Browns Ferry 1/2000.pdf: extracted 6 records, expected 7
+2026-04-17 17:32:42,743 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Browns Ferry 2/2000.pdf: extracted 11 records, expected 16
+2026-04-17 17:32:43,993 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Browns Ferry 3/2000.pdf: extracted 18 records, expected 21
+2026-04-17 17:33:29,695 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Brunswick 2/2006.pdf: extracted 42 records, expected 44
+2026-04-17 17:33:30,619 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Byron 1/2000.pdf: extracted 108 records, expected 119
+2026-04-17 17:33:31,984 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Byron 2/2000.pdf: extracted 95 records, expected 111
+2026-04-17 17:37:56,896 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Clinton/2000.pdf: extracted 189 records, expected 191
+2026-04-17 17:39:57,521 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Cooper/1999.pdf: extracted 130 records, expected 133
+2026-04-17 17:40:01,504 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/D.C. Cook 1/1999.pdf: extracted 387 records, expected 401
+2026-04-17 17:40:05,855 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/D.C. Cook 2/2003.pdf: extracted 114 records, expected 115
+2026-04-17 17:42:12,824 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Diablo Canyon 2/1998.pdf: extracted 104 records, expected 105
+2026-04-17 17:42:29,542 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Farley 1/2000.pdf: extracted 51 records, expected 54
+2026-04-17 17:42:30,621 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Farley 2/2000.pdf: extracted 41 records, expected 42
+2026-04-17 17:42:31,921 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Fermi 2/2000.pdf: extracted 77 records, expected 80
+2026-04-17 17:42:39,402 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Ginna/2000.pdf: extracted 59 records, expected 64
+2026-04-17 17:42:49,551 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Harris 1/2001.pdf: extracted 14 records, expected 19
+2026-04-17 17:43:06,581 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Millstone 2/2000.pdf: extracted 112 records, expected 113
+2026-04-17 17:43:07,989 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Millstone 3/2000.pdf: extracted 54 records, expected 68
+2026-04-17 17:43:08,862 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Monticello/2000.pdf: extracted 91 records, expected 102
+2026-04-17 17:43:10,283 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Nine Mile Point 1/2000.pdf: extracted 91 records, expected 114
+2026-04-17 17:43:11,456 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Nine Mile Point 2/2000.pdf: extracted 109 records, expected 117
+2026-04-17 17:43:12,380 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/North Anna 1/2000.pdf: extracted 14 records, expected 19
+2026-04-17 17:43:13,239 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/North Anna 2/2000.pdf: extracted 22 records, expected 29
+2026-04-17 18:00:27,840 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Oyster Creek/2000.pdf: extracted 136 records, expected 154
+2026-04-17 18:17:38,646 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Palo Verde 1/2000.pdf: extracted 0 records, expected 56
+2026-04-17 18:17:40,881 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Palo Verde 2/2000.pdf: extracted 53 records, expected 56
+2026-04-17 18:17:42,763 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Palo Verde 3/2000.pdf: extracted 47 records, expected 49
+2026-04-17 18:32:04,808 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Perry 1/2000.pdf: extracted 57 records, expected 73
+2026-04-17 18:32:11,214 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Point Beach 1/1999.pdf: extracted 147 records, expected 154
+2026-04-17 18:32:30,136 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Prairie Island 1/2000.pdf: extracted 25 records, expected 30
+2026-04-17 18:32:31,753 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Prairie Island 2/2000.pdf: extracted 38 records, expected 43
+2026-04-17 18:32:33,827 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Quad Cities 1/1999.pdf: extracted 116 records, expected 140
+2026-04-17 18:32:37,912 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/River Bend 1/2000.pdf: extracted 238 records, expected 242
+2026-04-17 18:32:40,672 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Saint Lucie 1/2000.pdf: extracted 45 records, expected 52
+2026-04-17 18:32:51,618 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/San Onofre 2/2000.pdf: extracted 71 records, expected 75
+2026-04-17 18:32:52,514 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/San Onofre 3/1998.pdf: extracted 94 records, expected 102
+2026-04-17 18:32:52,820 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/San Onofre 3/2000.pdf: extracted 74 records, expected 77
+2026-04-17 18:33:12,104 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Sequoyah 1/2000.pdf: extracted 31 records, expected 32
+2026-04-17 18:33:13,162 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Sequoyah 2/2000.pdf: extracted 38 records, expected 39
+2026-04-17 18:33:13,287 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Sequoyah 2/2002.pdf: extracted 35 records, expected 39
+2026-04-17 18:33:13,355 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Sequoyah 2/2003.pdf: extracted 29 records, expected 33
+2026-04-17 18:33:52,136 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Vogtle 1/2001.pdf: extracted 17 records, expected 22
+2026-04-17 18:34:00,316 WARNING /Users/xingyu/Desktop/NRC报告/数据公开/data/Wolf Creek 1/2002.pdf: extracted 14 records, expected 17
